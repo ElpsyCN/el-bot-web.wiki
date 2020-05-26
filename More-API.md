@@ -1,4 +1,6 @@
-- 腾讯官方接口获取头像：`http://q1.qlogo.cn/g?b=qq&nk=996955042&s=100`
+- 腾讯官方接口
+  - 获取 QQ 头像：`http://q1.qlogo.cn/g?b=qq&nk=QQ号&s=100`
+  - 获取 QQ 群头像: `http://p.qlogo.cn/gh/QQ群号码/QQ群号码/640/`
 
 |s/spec|px|
 |---|---|
